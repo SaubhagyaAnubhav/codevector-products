@@ -190,7 +190,6 @@ export default function App() {
     <main className="app">
       <section className="hero">
         <div>
-          <p className="eyebrow">CodeVector Backend Task</p>
           <h1>Product Browser</h1>
           <p className="subtitle">
             Browse 200,000 products using fast cursor-based pagination with category filtering.
